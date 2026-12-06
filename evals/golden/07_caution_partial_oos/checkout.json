@@ -1,0 +1,86 @@
+{
+  "id": "gid://shopify/AbandonedCheckout/900007",
+  "name": "#900007",
+  "createdAt": "2026-11-07T18:00:00Z",
+  "updatedAt": "2026-11-07T18:00:00Z",
+  "completedAt": null,
+  "abandonedCheckoutUrl": "https://shop.kitwright.example/checkouts/ac/900007/recover",
+  "note": null,
+  "discountCodes": [],
+  "totalPriceSet": {
+    "shopMoney": {
+      "amount": "99.00",
+      "currencyCode": "USD"
+    }
+  },
+  "customer": {
+    "firstName": "Alice",
+    "lastName": "Tester",
+    "defaultEmailAddress": {
+      "emailAddress": "alice@example.com",
+      "marketingState": "NOT_SUBSCRIBED"
+    }
+  },
+  "shippingAddress": {
+    "firstName": "Alice",
+    "countryCodeV2": "US",
+    "city": "Austin"
+  },
+  "billingAddress": {
+    "firstName": "Alice"
+  },
+  "lineItems": {
+    "nodes": [
+      {
+        "id": "gid://shopify/CheckoutLineItem/1",
+        "title": "In Stock",
+        "quantity": 1,
+        "sku": "SKU-1",
+        "originalTotalPriceSet": {
+          "shopMoney": {
+            "amount": "49.50",
+            "currencyCode": "USD"
+          }
+        },
+        "product": {
+          "id": "gid://shopify/Product/1",
+          "title": "In Stock",
+          "status": "ACTIVE"
+        },
+        "variant": {
+          "id": "gid://shopify/ProductVariant/1",
+          "sku": "SKU-1",
+          "availableForSale": true,
+          "inventoryQuantity": 5,
+          "sellableOnlineQuantity": 5,
+          "inventoryPolicy": "DENY"
+        }
+      },
+      {
+        "id": "gid://shopify/CheckoutLineItem/2",
+        "title": "OOS Part",
+        "quantity": 1,
+        "sku": "SKU-2",
+        "originalTotalPriceSet": {
+          "shopMoney": {
+            "amount": "49.50",
+            "currencyCode": "USD"
+          }
+        },
+        "product": {
+          "id": "gid://shopify/Product/2",
+          "title": "OOS Part",
+          "status": "ACTIVE"
+        },
+        "variant": {
+          "id": "gid://shopify/ProductVariant/2",
+          "sku": "SKU-2",
+          "availableForSale": false,
+          "inventoryQuantity": 0,
+          "sellableOnlineQuantity": 0,
+          "inventoryPolicy": "DENY"
+        }
+      }
+    ]
+  }
+}

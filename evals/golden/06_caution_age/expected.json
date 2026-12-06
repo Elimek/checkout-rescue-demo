@@ -1,0 +1,9 @@
+{
+  "decision": "rescue_caution",
+  "face_usd": 99.0,
+  "caution_reason_substrings": [
+    "age"
+  ],
+  "case": "06_caution_age",
+  "checkout_id": "900006"
+}

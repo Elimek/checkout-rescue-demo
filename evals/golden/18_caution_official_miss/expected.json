@@ -1,0 +1,11 @@
+{
+  "decision": "rescue_caution",
+  "face_usd": 99.0,
+  "case": "18_caution_official_miss",
+  "checkout_id": "900018",
+  "now": "2026-11-10T00:00:00Z",
+  "caution_reason_substrings": [
+    "shipping",
+    "miss"
+  ]
+}

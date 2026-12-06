@@ -1,0 +1,9 @@
+{
+  "decision": "rescue_caution",
+  "face_usd": 99.0,
+  "caution_reason_substrings": [
+    "low stock"
+  ],
+  "case": "04_caution_low_stock",
+  "checkout_id": "900004"
+}

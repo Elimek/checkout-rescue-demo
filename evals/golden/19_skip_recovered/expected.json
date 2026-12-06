@@ -1,0 +1,10 @@
+{
+  "decision": "skip_recovered",
+  "face_usd": 0.0,
+  "case": "19_skip_recovered",
+  "checkout_id": "900019",
+  "now": "2026-11-10T00:00:00Z",
+  "caution_reason_substrings": [
+    "recovered"
+  ]
+}

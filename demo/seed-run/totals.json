@@ -1,0 +1,35 @@
+{
+  "ingested": 13,
+  "ingest_errors": 0,
+  "score_errors": 0,
+  "new": 13,
+  "updated": 0,
+  "enqueued": 7,
+  "queue_exists": 0,
+  "queue_reopened": 0,
+  "skipped_decision": 6,
+  "upgraded_enqueue": 0,
+  "queue_auto_skipped": 0,
+  "checkouts_scored": 13,
+  "rescue_ready_count": 3,
+  "rescue_caution_count": 4,
+  "skip_no_contact_count": 1,
+  "skip_unsellable_count": 2,
+  "skip_cooling_count": 0,
+  "skip_official_sent_count": 2,
+  "skip_recovered_count": 1,
+  "official_miss_count": 10,
+  "official_monitor": {
+    "cooling": 0,
+    "official_sent": 3,
+    "official_miss": 10,
+    "recovered": 1
+  },
+  "drafts_ready_count": 7,
+  "total_face_usd": 792.0,
+  "conservative_recover_band_usd": {
+    "low_5pct": 39.6,
+    "high_15pct": 118.8,
+    "label": "illustrative 5\u201315% band ONLY \u2014 opportunity estimate, not recovered sales"
+  }
+}

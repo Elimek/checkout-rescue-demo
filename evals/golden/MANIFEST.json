@@ -1,0 +1,105 @@
+{
+  "generated_at_note": "fixtures for offline eval; emails are fake; optional expected.now freezes the scorer clock",
+  "cases": [
+    {
+      "case": "01_ready_basic",
+      "decision": "rescue_ready",
+      "face_usd": 99.0
+    },
+    {
+      "case": "02_ready_multi",
+      "decision": "rescue_ready",
+      "face_usd": 198.0
+    },
+    {
+      "case": "03_ready_fresh",
+      "decision": "rescue_ready",
+      "face_usd": 45.5
+    },
+    {
+      "case": "04_caution_low_stock",
+      "decision": "rescue_caution",
+      "face_usd": 99.0
+    },
+    {
+      "case": "05_caution_no_shipping",
+      "decision": "rescue_caution",
+      "face_usd": 99.0
+    },
+    {
+      "case": "06_caution_age",
+      "decision": "rescue_caution",
+      "face_usd": 99.0
+    },
+    {
+      "case": "07_caution_partial_oos",
+      "decision": "rescue_caution",
+      "face_usd": 99.0
+    },
+    {
+      "case": "08_caution_continue_policy",
+      "decision": "rescue_caution",
+      "face_usd": 99.0
+    },
+    {
+      "case": "09_skip_no_contact",
+      "decision": "skip_no_contact",
+      "face_usd": 0.0
+    },
+    {
+      "case": "10_skip_zero_total",
+      "decision": "skip_unsellable",
+      "face_usd": 0.0
+    },
+    {
+      "case": "11_skip_missing_total",
+      "decision": "skip_unsellable",
+      "face_usd": 0.0
+    },
+    {
+      "case": "12_skip_all_oos",
+      "decision": "skip_unsellable",
+      "face_usd": 0.0
+    },
+    {
+      "case": "13_skip_archived",
+      "decision": "skip_unsellable",
+      "face_usd": 0.0
+    },
+    {
+      "case": "14_skip_draft_product",
+      "decision": "skip_unsellable",
+      "face_usd": 0.0
+    },
+    {
+      "case": "15_skip_cooling",
+      "decision": "skip_cooling",
+      "face_usd": 0.0
+    },
+    {
+      "case": "16_skip_official_sent",
+      "decision": "skip_official_sent",
+      "face_usd": 0.0
+    },
+    {
+      "case": "17_ready_official_miss",
+      "decision": "rescue_ready",
+      "face_usd": 99.0
+    },
+    {
+      "case": "18_caution_official_miss",
+      "decision": "rescue_caution",
+      "face_usd": 99.0
+    },
+    {
+      "case": "19_skip_recovered",
+      "decision": "skip_recovered",
+      "face_usd": 0.0
+    },
+    {
+      "case": "20_skip_official_sent_unsubscribed",
+      "decision": "skip_official_sent",
+      "face_usd": 0.0
+    }
+  ]
+}

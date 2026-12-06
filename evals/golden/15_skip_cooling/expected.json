@@ -1,0 +1,11 @@
+{
+  "decision": "skip_cooling",
+  "face_usd": 0.0,
+  "case": "15_skip_cooling",
+  "checkout_id": "900015",
+  "now": "2026-11-10T15:00:00Z",
+  "caution_reason_substrings": [
+    "cooling",
+    "12"
+  ]
+}

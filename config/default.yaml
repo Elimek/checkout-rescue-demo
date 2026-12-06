@@ -1,0 +1,37 @@
+# Checkout Rescue demo — defaults (Asia/Hong_Kong)
+# Machine-readable twin: config/default.json (CLI loads JSON; this file is the ops mirror)
+lookback_days: 7
+batch_cap: 50
+timezone: Asia/Hong_Kong
+
+# Wait for Shopify official abandoned-checkout email (~10h) before any follow-up.
+# Scorer defaults to 12 if this key is missing; helpers/rescue.py also works standalone.
+official_cooling_hours: 12
+
+paths:
+  data_dir: data
+  db_name: cr.sqlite
+  payloads_dir: data/payloads
+  drafts_dir: data/drafts
+  ingest_dir: data/ingest
+  runs_dir: data/runs
+
+# Vendored scorer (helpers/rescue.py) — relative to this repository root
+scoring_helpers: helpers
+
+# Only these decisions enter pending_review queue
+enqueue_decisions:
+  - rescue_ready
+  - rescue_caution
+
+# Decision upgrade that re-enqueues even if checkout already seen.
+# Skips sit below enqueue decisions so skip_cooling → rescue_ready (official miss
+# after 12h) can upgrade and get enqueued / reopen a previously auto-skipped row.
+decision_rank:
+  skip_no_contact: 0
+  skip_unsellable: 1
+  skip_cooling: 2
+  skip_official_sent: 3
+  skip_recovered: 4
+  rescue_caution: 5
+  rescue_ready: 6

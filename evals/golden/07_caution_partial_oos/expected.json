@@ -1,0 +1,9 @@
+{
+  "decision": "rescue_caution",
+  "face_usd": 99.0,
+  "caution_reason_substrings": [
+    "partial OOS"
+  ],
+  "case": "07_caution_partial_oos",
+  "checkout_id": "900007"
+}

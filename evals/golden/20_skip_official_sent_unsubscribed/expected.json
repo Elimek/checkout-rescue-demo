@@ -1,0 +1,12 @@
+{
+  "decision": "skip_official_sent",
+  "face_usd": 0.0,
+  "case": "20_skip_official_sent_unsubscribed",
+  "checkout_id": "900020",
+  "now": "2026-11-10T00:00:00Z",
+  "caution_reason_substrings": [
+    "SENT"
+  ],
+  "official_delay_hours_min": 8,
+  "official_delay_hours_max": 12
+}

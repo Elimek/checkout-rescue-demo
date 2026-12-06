@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schema.kitwright.example/cr/audit_event.schema.json",
+  "title": "CheckoutRescueAuditEvent",
+  "type": "object",
+  "required": ["ts", "action"],
+  "properties": {
+    "id": { "type": ["integer", "null"] },
+    "ts": { "type": "string" },
+    "run_id": { "type": ["string", "null"] },
+    "checkout_id": { "type": ["string", "null"] },
+    "action": { "type": "string", "minLength": 1 },
+    "detail_json": { "type": ["string", "object", "null"] }
+  },
+  "additionalProperties": true
+}

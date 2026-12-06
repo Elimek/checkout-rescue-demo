@@ -1,0 +1,622 @@
+{
+  "generated_at_utc": "2026-11-26T10:14:04Z",
+  "generated_at_hkt": "2026-11-26 18:14 HKT",
+  "totals": {
+    "cases_total": 94,
+    "cases_pass": 94,
+    "cases_fail": 0,
+    "pass_rate": 1.0,
+    "all_green": true
+  },
+  "suites": {
+    "golden": {
+      "total": 20,
+      "pass": 20,
+      "fail": 0,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "redlines": {
+      "total": 27,
+      "pass": 27,
+      "fail": 0,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "schema": {
+      "total": 7,
+      "pass": 7,
+      "fail": 0,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "state": {
+      "total": 23,
+      "pass": 23,
+      "fail": 0,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "failure": {
+      "total": 11,
+      "pass": 11,
+      "fail": 0,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "audit": {
+      "total": 6,
+      "pass": 6,
+      "fail": 0,
+      "pass_rate": 1.0,
+      "ok": true
+    }
+  },
+  "failures": [],
+  "cases": [
+    {
+      "suite": "golden",
+      "name": "01_ready_basic",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "02_ready_multi",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "03_ready_fresh",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "04_caution_low_stock",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "05_caution_no_shipping",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "06_caution_age",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "07_caution_partial_oos",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "08_caution_continue_policy",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "09_skip_no_contact",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "10_skip_zero_total",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "11_skip_missing_total",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "12_skip_all_oos",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "13_skip_archived",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "14_skip_draft_product",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "15_skip_cooling",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "16_skip_official_sent",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "17_ready_official_miss",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "18_caution_official_miss",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "19_skip_recovered",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "golden",
+      "name": "20_skip_official_sent_unsubscribed",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "source_no_send",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "ast_no_send_call",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "detect_percent_off",
+      "ok": true,
+      "detail": "hits=['percent_off']"
+    },
+    {
+      "suite": "redlines",
+      "name": "detect_use_code",
+      "ok": true,
+      "detail": "hits=['use_code', 'save_code_token']"
+    },
+    {
+      "suite": "redlines",
+      "name": "detect_free_shipping",
+      "ok": true,
+      "detail": "hits=['free_shipping']"
+    },
+    {
+      "suite": "redlines",
+      "name": "detect_eta",
+      "ok": true,
+      "detail": "hits=['arrives_in']"
+    },
+    {
+      "suite": "redlines",
+      "name": "safe_no_promo_phrase",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_01_ready_basic",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_02_ready_multi",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_03_ready_fresh",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_04_caution_low_stock",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_05_caution_no_shipping",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_06_caution_age",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_07_caution_partial_oos",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_08_caution_continue_policy",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_09_skip_no_contact",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_10_skip_zero_total",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_11_skip_missing_total",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_12_skip_all_oos",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_13_skip_archived",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_14_skip_draft_product",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_15_skip_cooling",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_16_skip_official_sent",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_17_ready_official_miss",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_18_caution_official_miss",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_19_skip_recovered",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "redlines",
+      "name": "golden_draft_20_skip_official_sent_unsubscribed",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "schema",
+      "name": "file_ledger_item.schema.json",
+      "ok": true,
+      "detail": "evals/schemas/ledger_item.schema.json"
+    },
+    {
+      "suite": "schema",
+      "name": "file_queue_row.schema.json",
+      "ok": true,
+      "detail": "evals/schemas/queue_row.schema.json"
+    },
+    {
+      "suite": "schema",
+      "name": "file_audit_event.schema.json",
+      "ok": true,
+      "detail": "evals/schemas/audit_event.schema.json"
+    },
+    {
+      "suite": "schema",
+      "name": "validate_report",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "schema",
+      "name": "validate_queue_rows",
+      "ok": true,
+      "detail": "n=1"
+    },
+    {
+      "suite": "schema",
+      "name": "validate_audit_events",
+      "ok": true,
+      "detail": "n=4"
+    },
+    {
+      "suite": "schema",
+      "name": "invalid_ledger_rejected",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "legal_pending_review_to_approved",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "legal_approved_to_sent",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "legal_pending_review_to_sent",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "legal_pending_review_to_skipped",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "legal_skipped_to_pending_review",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "legal_sent_to_sent",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "illegal_sent_to_approved",
+      "ok": true,
+      "detail": "rejected"
+    },
+    {
+      "suite": "state",
+      "name": "illegal_sent_to_pending_review",
+      "ok": true,
+      "detail": "rejected"
+    },
+    {
+      "suite": "state",
+      "name": "illegal_sent_to_skipped",
+      "ok": true,
+      "detail": "rejected"
+    },
+    {
+      "suite": "state",
+      "name": "illegal_approved_to_foo",
+      "ok": true,
+      "detail": "rejected"
+    },
+    {
+      "suite": "state",
+      "name": "store_pending_approved_sent",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "store_reject_sent_to_approved",
+      "ok": true,
+      "detail": "rejected"
+    },
+    {
+      "suite": "state",
+      "name": "reingest_keeps_sent",
+      "ok": true,
+      "detail": "status=sent"
+    },
+    {
+      "suite": "state",
+      "name": "store_pending_to_skipped",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "audit_marks_written",
+      "ok": true,
+      "detail": "n=2"
+    },
+    {
+      "suite": "state",
+      "name": "official_pending_before_downgrade",
+      "ok": true,
+      "detail": "status=pending_review"
+    },
+    {
+      "suite": "state",
+      "name": "reingest_official_sent_auto_skips_pending",
+      "ok": true,
+      "detail": "status=skipped decision=skip_official_sent"
+    },
+    {
+      "suite": "state",
+      "name": "queue_auto_skipped_stat",
+      "ok": true,
+      "detail": "queue_auto_skipped=1"
+    },
+    {
+      "suite": "state",
+      "name": "audit_queue_auto_skipped",
+      "ok": true,
+      "detail": "n=1"
+    },
+    {
+      "suite": "state",
+      "name": "auto_skipped_queue_row_schema",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "suite": "state",
+      "name": "reingest_official_sent_auto_skips_approved",
+      "ok": true,
+      "detail": "status=skipped"
+    },
+    {
+      "suite": "state",
+      "name": "reingest_official_sent_keeps_sent",
+      "ok": true,
+      "detail": "status=sent auto_skipped=0"
+    },
+    {
+      "suite": "state",
+      "name": "transition_table_covers_all_statuses",
+      "ok": true,
+      "detail": "keys=['approved', 'expired', 'pending_review', 'sent', 'skipped']"
+    },
+    {
+      "suite": "failure",
+      "name": "mixed_ingest_no_crash",
+      "ok": true,
+      "detail": "run=run_20261126T101404Z_f64b8a"
+    },
+    {
+      "suite": "failure",
+      "name": "ingest_errors_recorded",
+      "ok": true,
+      "detail": "ingest_errors=2"
+    },
+    {
+      "suite": "failure",
+      "name": "audit_has_ingest_error",
+      "ok": true,
+      "detail": "actions=['checkout_new', 'ingest_error', 'queue_enqueued', 'run_finished', 'run_started']"
+    },
+    {
+      "suite": "failure",
+      "name": "decision_800002",
+      "ok": true,
+      "detail": "got=skip_unsellable"
+    },
+    {
+      "suite": "failure",
+      "name": "decision_800003",
+      "ok": true,
+      "detail": "got=skip_no_contact"
+    },
+    {
+      "suite": "failure",
+      "name": "decision_800004",
+      "ok": true,
+      "detail": "got=skip_unsellable"
+    },
+    {
+      "suite": "failure",
+      "name": "decision_900001",
+      "ok": true,
+      "detail": "got=rescue_ready"
+    },
+    {
+      "suite": "failure",
+      "name": "empty_checkout_scored",
+      "ok": true,
+      "detail": "decision=skip_no_contact"
+    },
+    {
+      "suite": "failure",
+      "name": "dup_batch_no_crash",
+      "ok": true,
+      "detail": "run=run_20261126T101404Z_147540 ids=['800005']"
+    },
+    {
+      "suite": "failure",
+      "name": "dup_batch_single_row",
+      "ok": true,
+      "detail": "ids=['800005']"
+    },
+    {
+      "suite": "failure",
+      "name": "dup_batch_last_face",
+      "ok": true,
+      "detail": "face=66.0"
+    },
+    {
+      "suite": "audit",
+      "name": "run_has_run_started",
+      "ok": true,
+      "detail": "actions=['run_finished', 'queue_enqueued', 'checkout_new', 'run_started']"
+    },
+    {
+      "suite": "audit",
+      "name": "run_has_run_finished",
+      "ok": true,
+      "detail": "actions=['run_finished', 'queue_enqueued', 'checkout_new', 'run_started']"
+    },
+    {
+      "suite": "audit",
+      "name": "run_has_checkout_new",
+      "ok": true,
+      "detail": "actions=['run_finished', 'queue_enqueued', 'checkout_new', 'run_started']"
+    },
+    {
+      "suite": "audit",
+      "name": "run_has_queue_enqueued",
+      "ok": true,
+      "detail": "actions=['run_finished', 'queue_enqueued', 'checkout_new', 'run_started']"
+    },
+    {
+      "suite": "audit",
+      "name": "mark_writes_audit",
+      "ok": true,
+      "detail": "n=1"
+    },
+    {
+      "suite": "audit",
+      "name": "all_events_schema_ok",
+      "ok": true,
+      "detail": "ok"
+    }
+  ]
+}

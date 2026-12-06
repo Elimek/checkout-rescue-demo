@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schema.kitwright.example/cr/queue_row.schema.json",
+  "title": "CheckoutRescueQueueRow",
+  "type": "object",
+  "required": [
+    "checkout_id",
+    "status",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "checkout_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending_review",
+        "approved",
+        "sent",
+        "skipped",
+        "expired"
+      ]
+    },
+    "draft_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "decision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "rescue_ready",
+        "rescue_caution",
+        "skip_no_contact",
+        "skip_unsellable",
+        "skip_cooling",
+        "skip_official_sent",
+        "skip_recovered",
+        null
+      ]
+    },
+    "face_usd": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

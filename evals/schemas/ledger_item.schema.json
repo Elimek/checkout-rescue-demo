@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schema.kitwright.example/cr/ledger_item.schema.json",
+  "title": "CheckoutRescueLedgerItem",
+  "type": "object",
+  "required": [
+    "checkout_id",
+    "decision",
+    "face_value_usd"
+  ],
+  "properties": {
+    "checkout_id": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "created_at_hkt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "email_masked": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "total": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "rescue_ready",
+        "rescue_caution",
+        "skip_no_contact",
+        "skip_unsellable",
+        "skip_cooling",
+        "skip_official_sent",
+        "skip_recovered"
+      ]
+    },
+    "face_value_usd": {
+      "type": "number"
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

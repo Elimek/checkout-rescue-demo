@@ -1,0 +1,65 @@
+{
+  "id": "gid://shopify/AbandonedCheckout/900016",
+  "name": "#900016",
+  "createdAt": "2026-11-09T00:00:00Z",
+  "updatedAt": "2026-11-09T10:05:35Z",
+  "completedAt": null,
+  "abandonedCheckoutUrl": "https://shop.kitwright.example/checkouts/ac/900016/recover",
+  "note": null,
+  "discountCodes": [],
+  "totalPriceSet": {
+    "shopMoney": {
+      "amount": "99.00",
+      "currencyCode": "USD"
+    }
+  },
+  "customer": {
+    "firstName": "Sam",
+    "lastName": "Tester",
+    "defaultEmailAddress": {
+      "emailAddress": "sent@example.com",
+      "marketingState": "NOT_SUBSCRIBED"
+    }
+  },
+  "shippingAddress": {
+    "firstName": "Sam",
+    "countryCodeV2": "US",
+    "city": "Austin"
+  },
+  "billingAddress": {
+    "firstName": "Sam"
+  },
+  "lineItems": {
+    "nodes": [
+      {
+        "id": "gid://shopify/CheckoutLineItem/1",
+        "title": "Gunpla HG Kit",
+        "quantity": 1,
+        "sku": "SKU-1",
+        "originalTotalPriceSet": {
+          "shopMoney": {
+            "amount": "49.50",
+            "currencyCode": "USD"
+          }
+        },
+        "product": {
+          "id": "gid://shopify/Product/1",
+          "title": "Gunpla HG Kit",
+          "status": "ACTIVE"
+        },
+        "variant": {
+          "id": "gid://shopify/ProductVariant/1",
+          "sku": "SKU-1",
+          "availableForSale": true,
+          "inventoryQuantity": 5,
+          "sellableOnlineQuantity": 5,
+          "inventoryPolicy": "DENY"
+        }
+      }
+    ]
+  },
+  "abandonment": {
+    "emailState": "SENT",
+    "emailSentAt": "2026-11-09T10:05:35Z"
+  }
+}
